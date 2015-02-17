@@ -1,0 +1,1 @@
+Has many methods for creating animated sprites from a sprite sheet.
